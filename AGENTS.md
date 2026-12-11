@@ -15,6 +15,8 @@ This repository is a library of film styles. Each style has a `styles/<slug>/STY
 
 **Films outside `styles/` are the user's: no LemoLab credit, no watermark.**
 
+**Turkish films (this fork):** the user writes in Turkish and the default film language is Turkish. Read [`turkce/README.md`](turkce/README.md) first. Any style that writes with a single-line font (Whiteboard Explainer and the like) uses `turkce/fonts/ReliefSingleLine.json` in place of EMS Tech, whose glyphs lack ğ ş ı İ. Narration is the user's own recording or edge-tts `tr-TR-EmelNeural` / `tr-TR-AhmetNeural`. YouTube Shorts / Reels are 1080×1920 (9:16), under 60 s, with every label and subtitle kept inside the vertical safe area.
+
 ## Start
 
 - **Their own styles first.** If `~/lemo-my-styles/README.md` exists, read it: it lists every style the user has saved, wherever it's kept, and their own styles ([`MY-STYLES.md`](MY-STYLES.md)) count like library styles. When they name a style, look there first, then in the library.
